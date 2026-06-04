@@ -14,11 +14,19 @@ The project includes parameter definition, state-space model construction, contr
 ### MinSeg Balancing Robot
 <img src="media/minseg_robot.png" width="700">
 
+### State-Space Model
+<img src="media/state_space_model.png" width="800">
+
 ### LQR Controller Scheme
 <img src="media/lqr_controller_scheme.png" width="800">
 
 ### Simulink Implementation
 <img src="media/simulink_model.png" width="900">
+
+### Closed-Loop Response
+<img src="media/closed_loop_response.png" width="800">
+
+---
 
 ## System Description
 
